@@ -49,7 +49,7 @@ I applied this classifier to reviews from ICLR 2021 (all posted after any review
   * _**The presentation of results (Table 3)** is a bit strange._
 * Linking targets of criticism to a NP that is more descriptive (something earlier in the coreference chain)
 * Dealing with things that aren't going to end up being in a coreference chain. E.g. bolded phrases below are coreferent, but no major coref datasets do discourse deixis
-  * _**The main focus and the message in the paper** is that the handcrafted features work better compared to learned features during training of NNs and having more training data results in better outcomes (i.e. a better privacy-utility trade-off)._)
-  * _Starting with the latter, this is apparent from the noise formulation in DPSGD, where the noise is reduced via sampling probability, which decreases as the data size grows_
+  * _The main focus and the message in the paper is that the handcrafted features work better compared to learned features during training of NNs and **having more training data results in better outcomes (i.e. a better privacy-utility trade-off).**_)
+  * _Starting with the latter, **this** is apparent from the noise formulation in DPSGD, where the noise is reduced via sampling probability, which decreases as the data size grows_
   * _Hence, I do not consider **this** as a new insight or a contribution._
 * Improving classifier input features
