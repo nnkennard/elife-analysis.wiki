@@ -1,3 +1,5 @@
+Clone this repository, then follow these steps:
+
 Set up environment
 ```
 conda create --name elife_env python=3.8
