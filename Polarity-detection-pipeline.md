@@ -38,8 +38,8 @@ python 02_train_eval_deps.py -m predict -d preprocessed/elife_mini/
 
 ### Train BERT classifier on DISAPERE, predict on eLife
 ```
-python 02_train_eval_bert.py -m train -d preprocessed/disapere_train/
-python 02_train_eval_bert.py -m predict -d preprocessed/elife_mini/
+python 03_train_eval_bert.py -m train -d preprocessed/disapere_train/
+python 03_train_eval_bert.py -m predict -d preprocessed/elife_mini/
 ```
 
 # Data format
