@@ -14,7 +14,7 @@ python -c 'import stanza; stanza.download("en")'
 ```
 wget https://raw.githubusercontent.com/nnkennard/DISAPERE/main/DISAPERE.tar.gz
 tar -zxvf DISAPERE.tar.gz
-mv DISAPERE data
+mv DISAPERE data/
 rm DISAPERE.tar.gz
 ```
 
